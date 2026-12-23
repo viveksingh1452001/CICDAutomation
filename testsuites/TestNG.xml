@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="e-commerce" parallel="tests">
+    <listeners>
+        <listener class-name="vivekkushvaha.Listeners"></listener>
+    </listeners>
+    <test thread-count="4" name="smoke">
+        <classes>
+            <class name="vivekkushvaha.StandAloneTest"/>
+        </classes>
+    </test>
+    <test thread-count="4" name="regression">
+        <classes>
+            <class name="vivekkushvaha.ErrorValidation"></class>
+        </classes>
+    </test>
+</suite>
